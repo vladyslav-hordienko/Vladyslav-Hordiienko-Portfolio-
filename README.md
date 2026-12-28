@@ -3,7 +3,7 @@
 
 ## Web Development & Databases
 
-### Appliance Inventory Management System
+### [Appliance Inventory Management System](https://github.com/vladyslav-hordienko/Appliance-Inventory-Management-System-)
 
 A full-stack web application developed as an individual university project for managing appliance inventory through a web-based interface.
 
@@ -11,7 +11,7 @@ The application allows users to add, search, update and delete appliance records
 
 The project involved frontend development, database design, server-side programming and the implementation of CRUD functionality.
 
-**Technologies:** Next.js, JavaScript, HTML, CSS, MySQL, REST APIs
+**Technologies:** Next.js, React, JavaScript, HTML, CSS, MySQL, REST APIs
 
 ---
 
